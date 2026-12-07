@@ -56,4 +56,4 @@ curl http://localhost:5000/
 
 ## Next step
 
-[03 Postgres + persistent volume](../03-Postgres-persistent-volume/README.md)
+[03 Postgres + persistent volume](../03-Postgres-persistent-volume/Readme.md)
