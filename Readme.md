@@ -8,7 +8,7 @@ Hands-on Podman projects, from basic to advanced.
 | --- | ------------------------------ | ------------ | --------- |
 | 01  | Nginx static site              | Basic        | Completed |
 | 02  | Containerized Flask/Node app   | Basic        | Completed |
-| 03  | Postgres + persistent volume   | Basic        | To do     |
+| 03  | Postgres + persistent volume   | Basic        | Completed |
 | 04  | WordPress + MariaDB pod        | Intermediate | To do     |
 | 05  | Quadlet + systemd              | Intermediate | To do     |
 | 06  | Vaultwarden/Gitea behind Caddy | Intermediate | To do     |
