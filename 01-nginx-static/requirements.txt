@@ -1,0 +1,2 @@
+# One container image per line
+docker.io/library/nginx:1.27
