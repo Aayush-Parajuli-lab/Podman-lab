@@ -1,0 +1,14 @@
+#secrets
+.env
+*.key
+*.pem 
+secrets/
+
+# editors and OS
+.vscode/
+.idea/
+.DS_Store
+
+# local data
+data/
+*.log
