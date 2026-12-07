@@ -4,21 +4,21 @@ Hands-on Podman projects, from basic to advanced.
 
 ## Projects
 
-| #   | Project                        | Level        | Status |
-| --- | ------------------------------ | ------------ | ------ |
-| 01  | Nginx static site              | Basic        | To do  |
-| 02  | Containerized Flask/Node app   | Basic        | To do  |
-| 03  | Postgres + persistent volume   | Basic        | To do  |
-| 04  | WordPress + MariaDB pod        | Intermediate | To do  |
-| 05  | Quadlet + systemd              | Intermediate | To do  |
-| 06  | Vaultwarden/Gitea behind Caddy | Intermediate | To do  |
-| 07  | Podman Compose                 | Intermediate | To do  |
-| 08  | CI/CD with GHCR                | Advanced     | To do  |
-| 09  | Auto-update + rollback         | Advanced     | To do  |
-| 10  | Monitoring stack               | Advanced     | To do  |
-| 11  | Hardening                      | Advanced     | To do  |
-| 12  | Kubernetes bridge              | Advanced     | To do  |
-| 13  | Capstone homelab               | Advanced     | To do  |
+| #   | Project                        | Level        | Status    |
+| --- | ------------------------------ | ------------ | --------- |
+| 01  | Nginx static site              | Basic        | Completed |
+| 02  | Containerized Flask/Node app   | Basic        | To do     |
+| 03  | Postgres + persistent volume   | Basic        | To do     |
+| 04  | WordPress + MariaDB pod        | Intermediate | To do     |
+| 05  | Quadlet + systemd              | Intermediate | To do     |
+| 06  | Vaultwarden/Gitea behind Caddy | Intermediate | To do     |
+| 07  | Podman Compose                 | Intermediate | To do     |
+| 08  | CI/CD with GHCR                | Advanced     | To do     |
+| 09  | Auto-update + rollback         | Advanced     | To do     |
+| 10  | Monitoring stack               | Advanced     | To do     |
+| 11  | Hardening                      | Advanced     | To do     |
+| 12  | Kubernetes bridge              | Advanced     | To do     |
+| 13  | Capstone homelab               | Advanced     | To do     |
 
 ## Notes
 
