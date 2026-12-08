@@ -85,4 +85,4 @@ python main.py list          # rows are still there
 
 ## Next step
 
-[04 WordPress + MariaDB pod](../04-WordPress-MariaDB-pod/README.md)
+[04 WordPress + MariaDB pod](../04-WordPress-MariaDB-pod/Readme.md)
