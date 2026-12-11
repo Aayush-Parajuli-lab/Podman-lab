@@ -1,0 +1,3 @@
+# Quadlet volume: Caddy autosaved config
+# Appears in `podman volume ls` as systemd-caddyconfig.
+[Volume]
