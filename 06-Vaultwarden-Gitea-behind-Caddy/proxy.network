@@ -1,0 +1,4 @@
+# Quadlet network. Copy to ~/.config/containers/systemd/proxy.network
+# Containers on a custom network can reach each other by container name.
+[Network]
+NetworkName=proxy-net
