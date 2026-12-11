@@ -1,0 +1,3 @@
+# Quadlet volume: Vaultwarden data (/data)
+# Appears in `podman volume ls` as systemd-vwdata.
+[Volume]
