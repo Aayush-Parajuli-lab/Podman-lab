@@ -1,0 +1,3 @@
+# Quadlet volume: Caddy data (certificates, local CA)
+# Appears in `podman volume ls` as systemd-caddydata.
+[Volume]
