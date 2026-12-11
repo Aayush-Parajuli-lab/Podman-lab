@@ -12,7 +12,7 @@ Hands-on Podman projects, from basic to advanced.
 | 04  | WordPress + MariaDB pod        | Intermediate | Completed |
 | 05  | Quadlet + systemd              | Intermediate | Completed |
 | 06  | Vaultwarden/Gitea behind Caddy | Intermediate | Completed |
-| 07  | Podman Compose                 | Intermediate | To do     |
+| 07  | Podman Compose                 | Intermediate | Completed |
 | 08  | CI/CD with GHCR                | Advanced     | To do     |
 | 09  | Auto-update + rollback         | Advanced     | To do     |
 | 10  | Monitoring stack               | Advanced     | To do     |
