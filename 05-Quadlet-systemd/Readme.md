@@ -116,4 +116,4 @@ python3 main.py nuke             # remove unit files, container AND volume
 
 ## Next step
 
-[06 Vaultwarden/Gitea behind Caddy](../06-Vaultwarden-Gitea-Caddy/README.md)
+[06 Vaultwarden/Gitea behind Caddy](../06-Vaultwarden-Gitea-behind-Caddy/Readme.md)
