@@ -1,0 +1,19 @@
+# Quadlet unit for Vaultwarden. No PublishPort: only Caddy can reach it.
+[Unit]
+Description=Vaultwarden (Quadlet)
+
+[Container]
+Image=docker.io/vaultwarden/server:latest
+ContainerName=vaultwarden
+Network=proxy.network
+Volume=vwdata.volume:/data:Z
+# Must match the public URL, including the port.
+Environment=DOMAIN=https://vault.lab.test:8443
+# Turn this off after you create your account.
+Environment=SIGNUPS_ALLOWED=true
+
+[Service]
+Restart=always
+
+[Install]
+WantedBy=default.target
