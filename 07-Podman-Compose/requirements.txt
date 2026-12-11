@@ -1,0 +1,19 @@
+# Project 07: Podman Compose
+#
+# Python packages: none. main.py uses the standard library only.
+#
+# System requirements (install with your package manager, not pip):
+#   python3          >= 3.8
+#   podman           >= 4.7   (the `podman compose` command)
+#   a compose provider, ONE of:
+#       podman-compose   (recommended, 1.1 or newer for healthcheck conditions)
+#       docker-compose   (v2; talks to Podman through its socket)
+#
+# Install the provider (main.py `install` prints the right line for your distro):
+#   Fedora:  sudo dnf install podman-compose
+#   Debian:  sudo apt install podman-compose
+#   Any:     pipx install podman-compose
+#
+# Ports: host ports 8000 (WordPress) and 8081 (Adminer) must be free.
+#        Stop project 04's pod first: python3 ../04-*/main.py down
+# Network: first run pulls mariadb:11, wordpress and adminer.
