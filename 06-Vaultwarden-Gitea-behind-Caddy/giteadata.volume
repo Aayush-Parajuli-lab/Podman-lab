@@ -1,0 +1,3 @@
+# Quadlet volume: Gitea data (/data)
+# Appears in `podman volume ls` as systemd-giteadata.
+[Volume]
