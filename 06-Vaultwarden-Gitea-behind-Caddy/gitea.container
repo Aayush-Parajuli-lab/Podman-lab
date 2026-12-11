@@ -1,0 +1,21 @@
+# Quadlet unit for Gitea. No PublishPort: only Caddy can reach it.
+[Unit]
+Description=Gitea (Quadlet)
+
+[Container]
+Image=docker.io/gitea/gitea:latest
+ContainerName=gitea
+Network=proxy.network
+Volume=giteadata.volume:/data:Z
+Environment=GITEA__server__DOMAIN=git.lab.test
+Environment=GITEA__server__ROOT_URL=https://git.lab.test:8443/
+Environment=GITEA__server__HTTP_PORT=3000
+# SSH is not published, so turn it off to avoid a broken clone URL.
+Environment=GITEA__server__DISABLE_SSH=true
+Environment=GITEA__database__DB_TYPE=sqlite3
+
+[Service]
+Restart=always
+
+[Install]
+WantedBy=default.target
