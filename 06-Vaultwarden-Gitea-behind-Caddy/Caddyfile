@@ -1,0 +1,18 @@
+# Caddyfile for project 06.
+# Rootless Podman cannot bind ports below 1024, so Caddy listens on 8080/8443
+# inside the container and the same numbers are published on the host.
+{
+	http_port 8080
+	https_port 8443
+	# Use Caddy's own local CA for every site (these names are not public domains).
+	local_certs
+}
+
+# Upstreams are container names. They resolve through the shared custom network.
+vault.lab.test {
+	reverse_proxy vaultwarden:80
+}
+
+git.lab.test {
+	reverse_proxy gitea:3000
+}
